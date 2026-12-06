@@ -199,10 +199,11 @@ There will be public hearings on agenda item 4 prior to Council discussion. You 
 
 
 ## 10. Short Term Rental Public Hearing 
-Here is a link to the draft [short term rental ordinance](../files/20261125_draft_STR_regulation.pdf)
 
-Summary: 
-    - Set a public hearing on [short term rental ordinance](../files/20261125_draft_STR_regulation.pdf) for January 4, 2027 - old business
+Here is a link to the draft [short term rental ordinance](../files/20261125_draft_STR_regulation.pdf). 
+
+- Summary:
+    - Set a public hearing on for January 4, 2027 - old business
     - STR ordinances have been working through Legislative committee all year
     - Proposed ordinance does the following:
         - Brings applicants in front of the zoning board
@@ -213,7 +214,7 @@ Summary:
             - NH Rooms and Meals Tax ID
             - Proof of required liability insurance
             - Proof of Zoning Board of Adjustment approval (Special Exception or Variance)
-        - Application Fee is $250
+        - Application fee is $250
         - Caps rental days to 179 cumulative days (if owner lives in property) or 120 cumulative days (if owner does not live in property)
         - Short term rentals are rentals lasting less than 30 days
         - Fire department would conduct a life-safety inspection, valid for 5 years
