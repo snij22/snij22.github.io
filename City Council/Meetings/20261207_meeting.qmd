@@ -177,7 +177,8 @@ There will be public hearings on agenda item 4 prior to Council discussion. You 
     - Extending loan terms from 7 to 10 years keeps the cost within budgeted amount (~$60,000)
     - Retaining the 7 year loan term increases the annual cost to $80,202.
     - $31,000 spent on repairs of current ambulance
-    - Total cost of the ambulance is $466,236
+    - Total cost of the ambulance is $466,236.
+    
 ### How Sam Sees It: 
 - I appreciate wanting to extend the life of the loan to stay in budget, but I think that will cost too much.
 - I'd like to address this at the next budget cycle, potentially paying some of this cost early.
@@ -230,6 +231,7 @@ Summary:
     -  Allows more than just city clerk to publish hearings
     - Changes lead time for public hearing notice from 10 days to 7 days globally, except when defined otherwise in RSA.
     - Retains the need to post in the newspaper.
+
 ### How Sam Sees it: 
 - We should schedule this hearing.
 - This came before the council already and is a revision based on the council's input. 
