@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -40,14 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c9bea316bd6e2aa8a851b22378a4b67a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-35093ee8ff3d7a50d8bf116ee5cec942.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -98,12 +99,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -126,12 +121,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -154,12 +143,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -182,12 +165,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -223,19 +200,18 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 <link rel="alternate" type="application/rss+xml" title="Franklin Forward" href="index.xml" data-external="1"></head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Franklin Forward</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -249,15 +225,16 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -268,7 +245,7 @@ window.Quarto = {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
         <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
         <div id="quarto-search" class="" title="Search"></div>
@@ -284,22 +261,16 @@ window.Quarto = {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">City Council</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">City Council</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
- <span class="menu-text">Committees</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Committees</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./City Council/Committees/2026 Committee assignments.html" class="sidebar-item-text sidebar-link">
@@ -412,13 +383,10 @@ window.Quarto = {
   </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
- <span class="menu-text">Meetings</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Meetings</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./City Council/Meetings/20251101_ November.html" class="sidebar-item-text sidebar-link">
@@ -491,17 +459,20 @@ window.Quarto = {
  <span class="menu-text">October 13, 2026 City Council</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./City Council/Meetings/20261207_meeting.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">December 07, 2026 City Council</span></a>
+  </div>
+</li>
       </ul>
   </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
- <span class="menu-text">Workshops</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Workshops</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./City Council/Workshops/20260120_budget.html" class="sidebar-item-text sidebar-link">
@@ -610,13 +581,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Franklin Facts</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Franklin Facts</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Franklin Facts/20260114_zone_tax_val.html" class="sidebar-item-text sidebar-link">
@@ -651,13 +619,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
- <span class="menu-text">Other Posts</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Other Posts</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Other Posts/20250125_budget_workshop_reflection.html" class="sidebar-item-text sidebar-link">
@@ -666,13 +631,10 @@ window.Quarto = {
 </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false">
- <span class="menu-text">FY2027 Budget Review</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">FY2027 Budget Review</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Other Posts/FY2027_budget_review/20260610_cm_budget_review.html" class="sidebar-item-text sidebar-link">
@@ -737,7 +699,7 @@ window.Quarto = {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -747,7 +709,7 @@ window.Quarto = {
   <li><a href="#other-posts" id="toc-other-posts" class="nav-link" data-scroll-target="#other-posts">Other Posts</a></li>
   </ul>
 </nav>
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(63)</span></div><div class="category" data-category="QnVkZ2V0">Budget <span class="quarto-category-count">(10)</span></div><div class="category" data-category="Q2FwaXRhbCUyMEltcHJvdmVtZW50cw==">Capital Improvements <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q2l0eSUyMENvdW5jaWwlMjBNZWV0aW5n">City Council Meeting <span class="quarto-category-count">(12)</span></div><div class="category" data-category="Q29tbWl0dGVl">Committee <span class="quarto-category-count">(18)</span></div><div class="category" data-category="TGVnaXNsYXRpdmU=">Legislative <span class="quarto-category-count">(8)</span></div><div class="category" data-category="UGFya3MlMjAlMjYlMjBSZWM=">Parks &amp; Rec <span class="quarto-category-count">(5)</span></div><div class="category" data-category="UG9saWNl">Police <span class="quarto-category-count">(4)</span></div><div class="category" data-category="UHJvcGVydHklMjB0YXg=">Property tax <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UmVmbGVjdGlvbg==">Reflection <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Um9hZHM=">Roads <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VGF4JTIwQ2Fw">Tax Cap <span class="quarto-category-count">(2)</span></div><div class="category" data-category="VElG">TIF <span class="quarto-category-count">(1)</span></div><div class="category" data-category="V29ya3Nob3A=">Workshop <span class="quarto-category-count">(17)</span></div><div class="category" data-category="Wm9uaW5n">Zoning <span class="quarto-category-count">(2)</span></div></div><div class="quarto-margin-footer"><div class="margin-footer-item">
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(64)</span></div><div class="category" data-category="QnVkZ2V0">Budget <span class="quarto-category-count">(10)</span></div><div class="category" data-category="Q2FwaXRhbCUyMEltcHJvdmVtZW50cw==">Capital Improvements <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q2l0eSUyMENvdW5jaWwlMjBNZWV0aW5n">City Council Meeting <span class="quarto-category-count">(13)</span></div><div class="category" data-category="Q29tbWl0dGVl">Committee <span class="quarto-category-count">(18)</span></div><div class="category" data-category="TGVnaXNsYXRpdmU=">Legislative <span class="quarto-category-count">(8)</span></div><div class="category" data-category="UGFya3MlMjAlMjYlMjBSZWM=">Parks &amp; Rec <span class="quarto-category-count">(5)</span></div><div class="category" data-category="UG9saWNl">Police <span class="quarto-category-count">(4)</span></div><div class="category" data-category="UHJvcGVydHklMjB0YXg=">Property tax <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UmVmbGVjdGlvbg==">Reflection <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Um9hZHM=">Roads <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VGF4JTIwQ2Fw">Tax Cap <span class="quarto-category-count">(2)</span></div><div class="category" data-category="VElG">TIF <span class="quarto-category-count">(1)</span></div><div class="category" data-category="V29ya3Nob3A=">Workshop <span class="quarto-category-count">(17)</span></div><div class="category" data-category="Wm9uaW5n">Zoning <span class="quarto-category-count">(2)</span></div></div><div class="quarto-margin-footer"><div class="margin-footer-item">
 <style type="text/css">@import url("https://assets.mlcdn.com/fonts.css?version=1767876");</style>
     <style type="text/css">
     /* LOADER */
@@ -1630,7 +1592,7 @@ window.Quarto = {
         </script>
 </div></div></div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
@@ -1684,7 +1646,23 @@ Description
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q2l0eSUyMENvdW5jaWwlMjBNZWV0aW5n" data-listing-date-sort="1791504000000" data-listing-file-modified-sort="1791813616675" data-listing-date-modified-sort="1791763200000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1377" data-listing-title-sort="October 13, 2026 City Council" data-listing-filename-sort="20261013_meeting.qmd">
+<tr data-index="0" data-categories="Q2l0eSUyMENvdW5jaWwlMjBNZWV0aW5n" data-listing-date-sort="1796515200000" data-listing-file-modified-sort="1796554933489" data-listing-date-modified-sort="1796515200000" data-listing-reading-time-sort="15" data-listing-word-count-sort="2863" data-listing-title-sort="December 07, 2026 City Council" data-listing-filename-sort="20261207_meeting.qmd">
+<td>
+<span class="listing-date">Dec 6, 2026</span>
+</td>
+<td>
+<span class="listing-date-modified">Dec 6, 2026</span>
+</td>
+<td>
+<a href="./City Council/Meetings/20261207_meeting.html" class="title listing-title">December 07, 2026 City Council</a>
+</td>
+<td>
+<span class="listing-description">Preview of topics for 12/7/2026 City Council meeting</span>
+</td>
+
+</tr>
+
+<tr data-index="1" data-categories="Q2l0eSUyMENvdW5jaWwlMjBNZWV0aW5n" data-listing-date-sort="1791504000000" data-listing-file-modified-sort="1796554933489" data-listing-date-modified-sort="1791763200000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1377" data-listing-title-sort="October 13, 2026 City Council" data-listing-filename-sort="20261013_meeting.qmd">
 <td>
 <span class="listing-date">Oct 9, 2026</span>
 </td>
@@ -1700,7 +1678,7 @@ Description
 
 </tr>
 
-<tr data-index="1" data-categories="Q2l0eSUyMENvdW5jaWwlMjBNZWV0aW5n" data-listing-date-sort="1790553600000" data-listing-file-modified-sort="1791813616675" data-listing-date-modified-sort="1790553600000" data-listing-reading-time-sort="11" data-listing-word-count-sort="2058" data-listing-title-sort="September 28, 2026 City Council" data-listing-filename-sort="20260928_meeting.qmd">
+<tr data-index="2" data-categories="Q2l0eSUyMENvdW5jaWwlMjBNZWV0aW5n" data-listing-date-sort="1790553600000" data-listing-file-modified-sort="1796554933489" data-listing-date-modified-sort="1790553600000" data-listing-reading-time-sort="11" data-listing-word-count-sort="2058" data-listing-title-sort="September 28, 2026 City Council" data-listing-filename-sort="20260928_meeting.qmd">
 <td>
 <span class="listing-date">Sep 28, 2026</span>
 </td>
@@ -1716,7 +1694,7 @@ Description
 
 </tr>
 
-<tr data-index="2" data-categories="Q29tbWl0dGVlJTJDTGVnaXNsYXRpdmU=" data-listing-date-sort="1788652800000" data-listing-file-modified-sort="1791813616674" data-listing-date-modified-sort="1789603200000" data-listing-reading-time-sort="4" data-listing-word-count-sort="710" data-listing-title-sort="September 17, 2026 Legislative" data-listing-filename-sort="20260906_leg.qmd">
+<tr data-index="3" data-categories="Q29tbWl0dGVlJTJDTGVnaXNsYXRpdmU=" data-listing-date-sort="1788652800000" data-listing-file-modified-sort="1796554933489" data-listing-date-modified-sort="1789603200000" data-listing-reading-time-sort="4" data-listing-word-count-sort="710" data-listing-title-sort="September 17, 2026 Legislative" data-listing-filename-sort="20260906_leg.qmd">
 <td>
 <span class="listing-date">Sep 6, 2026</span>
 </td>
@@ -1732,22 +1710,6 @@ Description
 
 </tr>
 
-<tr data-index="3" data-categories="V29ya3Nob3A=" data-listing-date-sort="1788652800000" data-listing-file-modified-sort="1791813616676" data-listing-date-modified-sort="1789257600000" data-listing-reading-time-sort="1" data-listing-word-count-sort="16" data-listing-title-sort="September 14, 2026 - Robert's rules workshop" data-listing-filename-sort="20260906_roberts_rules.qmd">
-<td>
-<span class="listing-date">Sep 6, 2026</span>
-</td>
-<td>
-<span class="listing-date-modified">Sep 13, 2026</span>
-</td>
-<td>
-<a href="./City Council/Workshops/20260906_roberts_rules.html" class="title listing-title">September 14, 2026 - Robert’s rules workshop</a>
-</td>
-<td>
-<span class="listing-description">This is workshop to review Robert’s rules of order</span>
-</td>
-
-</tr>
-
 </tbody>
 </table>
 <div class="listing-no-matching d-none">No matching items</div>
@@ -1757,27 +1719,29 @@ Description
 <h1>2027 Budget Hub</h1>
 <div id="listing-FY27_budget" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1791813616681" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="1" data-listing-word-count-sort="109">
-<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1796554933495" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="1" data-listing-word-count-sort="109">
+<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title" data-anchor-id="budget-hub">
-<a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external">FY2027 Budget Landing page</a>
+<a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external-icon">FY2027 Budget Landing page</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
 
 </div>
-<div class="delink listing-description"><a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external">
+<div class="listing-description">
+<a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external-icon">
 <p>Overall FY 2027 budget thoughts and links to specific budget sections</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external">
+<a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external-icon">
 <div class="listing-date">
 Jun 10, 2026
 </div>
@@ -1795,27 +1759,29 @@ Sam Jacobson
 <h1>Franklin Facts</h1>
 <div id="listing-ff" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="VGF4JTIwQ2Fw" data-listing-date-sort="1785628800000" data-listing-file-modified-sort="1791813616680" data-listing-date-modified-sort="1785715200000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1061">
-<div class="thumbnail"><a href="./Franklin Facts/20260802_pickups.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-categories="VGF4JTIwQ2Fw" data-listing-date-sort="1785628800000" data-listing-file-modified-sort="1796554933494" data-listing-date-modified-sort="1785715200000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1061">
+<div class="thumbnail"><a href="./Franklin Facts/20260802_pickups.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="Franklin Facts/20260802_pickups_files/figure-html/total taxes plot-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title" data-anchor-id="franklin-facts">
-<a href="./Franklin Facts/20260802_pickups.html" class="no-external">Pickups, Inflation, and Property Taxes</a>
+<a href="./Franklin Facts/20260802_pickups.html" class="no-external-icon">Pickups, Inflation, and Property Taxes</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('VGF4JTIwQ2Fw'); return false;">Tax Cap</div>
 
 </div>
-<div class="delink listing-description"><a href="./Franklin Facts/20260802_pickups.html" class="no-external">
+<div class="listing-description">
+<a href="./Franklin Facts/20260802_pickups.html" class="no-external-icon">
 <p>How have new construction and inflation adjustments contributions to the tax cap changed over time?</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./Franklin Facts/20260802_pickups.html" class="no-external">
+<a href="./Franklin Facts/20260802_pickups.html" class="no-external-icon">
 <div class="listing-date">
 Aug 2, 2026
 </div>
@@ -1825,15 +1791,15 @@ Sam Jacobson
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="VElGJTJDVGF4JTIwQ2Fw" data-listing-date-sort="1775606400000" data-listing-file-modified-sort="1791813616680" data-listing-date-modified-sort="1775606400000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1338">
-<div class="thumbnail"><a href="./Franklin Facts/20260408_industrial_tif.html" class="no-external">
+<div class="quarto-post image-right" data-index="1" data-categories="VElGJTJDVGF4JTIwQ2Fw" data-listing-date-sort="1775606400000" data-listing-file-modified-sort="1796554933494" data-listing-date-modified-sort="1775606400000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1338">
+<div class="thumbnail"><a href="./Franklin Facts/20260408_industrial_tif.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="Franklin Facts/20260408_industrial_tif_files/figure-html/tif financials-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./Franklin Facts/20260408_industrial_tif.html" class="no-external">The Value of the Industrial Park TIF</a>
+<a href="./Franklin Facts/20260408_industrial_tif.html" class="no-external-icon">The Value of the Industrial Park TIF</a>
 </h3>
 <div class="listing-categories">
 
@@ -1842,12 +1808,14 @@ Sam Jacobson
 <div class="listing-category" onclick="window.quartoListingCategory('VGF4JTIwQ2Fw'); return false;">Tax Cap</div>
 
 </div>
-<div class="delink listing-description"><a href="./Franklin Facts/20260408_industrial_tif.html" class="no-external">
+<div class="listing-description">
+<a href="./Franklin Facts/20260408_industrial_tif.html" class="no-external-icon">
 <p>How much money has the industrial park tax increment finance (TIF) district generated over the last 13 years?</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./Franklin Facts/20260408_industrial_tif.html" class="no-external">
+<a href="./Franklin Facts/20260408_industrial_tif.html" class="no-external-icon">
 <div class="listing-date">
 Apr 8, 2026
 </div>
@@ -1857,15 +1825,15 @@ Sam Jacobson
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="Um9hZHMlMkNDYXBpdGFsJTIwSW1wcm92ZW1lbnRz" data-listing-date-sort="1771718400000" data-listing-file-modified-sort="1791813616680" data-listing-date-modified-sort="1771718400000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1004">
-<div class="thumbnail"><a href="./Franklin Facts/20260221_road_network_length.html" class="no-external">
+<div class="quarto-post image-right" data-index="2" data-categories="Um9hZHMlMkNDYXBpdGFsJTIwSW1wcm92ZW1lbnRz" data-listing-date-sort="1771718400000" data-listing-file-modified-sort="1796554933494" data-listing-date-modified-sort="1771718400000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1004">
+<div class="thumbnail"><a href="./Franklin Facts/20260221_road_network_length.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./Franklin Facts/20260221_road_network_length.html" class="no-external">The Long And Winding Road</a>
+<a href="./Franklin Facts/20260221_road_network_length.html" class="no-external-icon">The Long And Winding Road</a>
 </h3>
 <div class="listing-categories">
 
@@ -1874,12 +1842,14 @@ Sam Jacobson
 <div class="listing-category" onclick="window.quartoListingCategory('Q2FwaXRhbCUyMEltcHJvdmVtZW50cw=='); return false;">Capital Improvements</div>
 
 </div>
-<div class="delink listing-description"><a href="./Franklin Facts/20260221_road_network_length.html" class="no-external">
+<div class="listing-description">
+<a href="./Franklin Facts/20260221_road_network_length.html" class="no-external-icon">
 <p>How much road footage does Franklin have.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./Franklin Facts/20260221_road_network_length.html" class="no-external">
+<a href="./Franklin Facts/20260221_road_network_length.html" class="no-external-icon">
 <div class="listing-date">
 Feb 22, 2026
 </div>
@@ -1889,15 +1859,15 @@ Sam Jacobson
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="Wm9uaW5nJTJDUHJvcGVydHklMjB0YXg=" data-listing-date-sort="1769558400000" data-listing-file-modified-sort="1791813616680" data-listing-date-modified-sort="1769558400000" data-listing-reading-time-sort="10" data-listing-word-count-sort="1812">
-<div class="thumbnail"><a href="./Franklin Facts/20260128_City Property.html" class="no-external">
+<div class="quarto-post image-right" data-index="3" data-categories="Wm9uaW5nJTJDUHJvcGVydHklMjB0YXg=" data-listing-date-sort="1769558400000" data-listing-file-modified-sort="1796554933494" data-listing-date-modified-sort="1769558400000" data-listing-reading-time-sort="10" data-listing-word-count-sort="1812">
+<div class="thumbnail"><a href="./Franklin Facts/20260128_City Property.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./Franklin Facts/20260128_City Property.html" class="no-external">How Much Property Does the City Own?</a>
+<a href="./Franklin Facts/20260128_City Property.html" class="no-external-icon">How Much Property Does the City Own?</a>
 </h3>
 <div class="listing-categories">
 
@@ -1906,12 +1876,14 @@ Sam Jacobson
 <div class="listing-category" onclick="window.quartoListingCategory('UHJvcGVydHklMjB0YXg='); return false;">Property tax</div>
 
 </div>
-<div class="delink listing-description"><a href="./Franklin Facts/20260128_City Property.html" class="no-external">
+<div class="listing-description">
+<a href="./Franklin Facts/20260128_City Property.html" class="no-external-icon">
 <p>How much property does the city own, where is it, and how valuable is it?</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./Franklin Facts/20260128_City Property.html" class="no-external">
+<a href="./Franklin Facts/20260128_City Property.html" class="no-external-icon">
 <div class="listing-date">
 Jan 28, 2026
 </div>
@@ -1921,27 +1893,29 @@ Sam Jacobson
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="Wm9uaW5n" data-listing-date-sort="1768348800000" data-listing-file-modified-sort="1791813616679" data-listing-date-modified-sort="1769299200000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1298">
-<div class="thumbnail"><a href="./Franklin Facts/20260114_zone_tax_val.html" class="no-external">
+<div class="quarto-post image-right" data-index="4" data-categories="Wm9uaW5n" data-listing-date-sort="1768348800000" data-listing-file-modified-sort="1796554933492" data-listing-date-modified-sort="1769299200000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1298">
+<div class="thumbnail"><a href="./Franklin Facts/20260114_zone_tax_val.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="Franklin Facts/20260114_zone_tax_val_files/figure-html/plot the zones-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./Franklin Facts/20260114_zone_tax_val.html" class="no-external">Tax Base by Zone</a>
+<a href="./Franklin Facts/20260114_zone_tax_val.html" class="no-external-icon">Tax Base by Zone</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('Wm9uaW5n'); return false;">Zoning</div>
 
 </div>
-<div class="delink listing-description"><a href="./Franklin Facts/20260114_zone_tax_val.html" class="no-external">
+<div class="listing-description">
+<a href="./Franklin Facts/20260114_zone_tax_val.html" class="no-external-icon">
 <p>Looking at all the property in the city, how much tax base is in each zoned category.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./Franklin Facts/20260114_zone_tax_val.html" class="no-external">
+<a href="./Franklin Facts/20260114_zone_tax_val.html" class="no-external-icon">
 <div class="listing-date">
 Jan 14, 2026
 </div>
@@ -1959,207 +1933,29 @@ Sam Jacobson
 <h1>Other Posts</h1>
 <div id="listing-misc" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1791813616681" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="4" data-listing-word-count-sort="635">
-<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_revenue_budget_review.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1796554933495" data-listing-date-modified-sort="1781222400000" data-listing-reading-time-sort="5" data-listing-word-count-sort="913">
+<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_school_budget_review.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title" data-anchor-id="other-posts">
-<a href="./Other Posts/FY2027_budget_review/20260610_revenue_budget_review.html" class="no-external">FY2027 City Revenue</a>
+<a href="./Other Posts/FY2027_budget_review/20260610_school_budget_review.html" class="no-external-icon">FY2027 School Budget</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
 
 </div>
-<div class="delink listing-description"><a href="./Other Posts/FY2027_budget_review/20260610_revenue_budget_review.html" class="no-external">
-<p>Discussion of the FY2027 proposed City Revenues</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./Other Posts/FY2027_budget_review/20260610_revenue_budget_review.html" class="no-external">
-<div class="listing-date">
-Jun 10, 2026
-</div>
-<div class="listing-author">
-Sam Jacobson
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1791813616681" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="1" data-listing-word-count-sort="109">
-<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external">FY2027 Budget Landing page</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
-
-</div>
-<div class="delink listing-description"><a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external">
-<p>Overall FY 2027 budget thoughts and links to specific budget sections</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external">
-<div class="listing-date">
-Jun 10, 2026
-</div>
-<div class="listing-author">
-Sam Jacobson
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1791813616681" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="4" data-listing-word-count-sort="701">
-<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_other_budget_review.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./Other Posts/FY2027_budget_review/20260610_other_budget_review.html" class="no-external">FY2027 Other Budget</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
-
-</div>
-<div class="delink listing-description"><a href="./Other Posts/FY2027_budget_review/20260610_other_budget_review.html" class="no-external">
-<p>Discussion of the FY2027 proposed Finance, Welfare, Clerks, Library, and other departments’ Budgets</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./Other Posts/FY2027_budget_review/20260610_other_budget_review.html" class="no-external">
-<div class="listing-date">
-Jun 10, 2026
-</div>
-<div class="listing-author">
-Sam Jacobson
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1791813616681" data-listing-date-modified-sort="1781827200000" data-listing-reading-time-sort="2" data-listing-word-count-sort="346">
-<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_fire_budget_review.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./Other Posts/FY2027_budget_review/20260610_fire_budget_review.html" class="no-external">FY2027 Fire Budget</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
-
-</div>
-<div class="delink listing-description"><a href="./Other Posts/FY2027_budget_review/20260610_fire_budget_review.html" class="no-external">
-<p>Discussion of the FY2027 proposed Fire Budget</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./Other Posts/FY2027_budget_review/20260610_fire_budget_review.html" class="no-external">
-<div class="listing-date">
-Jun 10, 2026
-</div>
-<div class="listing-author">
-Sam Jacobson
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="4" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1791813616681" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="2" data-listing-word-count-sort="221">
-<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_parks_budget_review.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./Other Posts/FY2027_budget_review/20260610_parks_budget_review.html" class="no-external">FY2027 Parks and Recreation Budget</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
-
-</div>
-<div class="delink listing-description"><a href="./Other Posts/FY2027_budget_review/20260610_parks_budget_review.html" class="no-external">
-<p>Discussion of the FY2027 proposed Parks and Recreation Budget</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./Other Posts/FY2027_budget_review/20260610_parks_budget_review.html" class="no-external">
-<div class="listing-date">
-Jun 10, 2026
-</div>
-<div class="listing-author">
-Sam Jacobson
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="5" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1791813616681" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="2" data-listing-word-count-sort="305">
-<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_msd_budget_review.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./Other Posts/FY2027_budget_review/20260610_msd_budget_review.html" class="no-external">FY2027 Municipal Services Budget</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
-
-</div>
-<div class="delink listing-description"><a href="./Other Posts/FY2027_budget_review/20260610_msd_budget_review.html" class="no-external">
-<p>Discussion of the FY2027 proposed Municipal Services Department Budget</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./Other Posts/FY2027_budget_review/20260610_msd_budget_review.html" class="no-external">
-<div class="listing-date">
-Jun 10, 2026
-</div>
-<div class="listing-author">
-Sam Jacobson
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="6" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1791813616681" data-listing-date-modified-sort="1781222400000" data-listing-reading-time-sort="5" data-listing-word-count-sort="913">
-<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_school_budget_review.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./Other Posts/FY2027_budget_review/20260610_school_budget_review.html" class="no-external">FY2027 School Budget</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
-
-</div>
-<div class="delink listing-description"><a href="./Other Posts/FY2027_budget_review/20260610_school_budget_review.html" class="no-external">
+<div class="listing-description">
+<a href="./Other Posts/FY2027_budget_review/20260610_school_budget_review.html" class="no-external-icon">
 <p>Discussion of the FY2027 proposed School Budget</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./Other Posts/FY2027_budget_review/20260610_school_budget_review.html" class="no-external">
+<a href="./Other Posts/FY2027_budget_review/20260610_school_budget_review.html" class="no-external-icon">
 <div class="listing-date">
 Jun 10, 2026
 </div>
@@ -2169,27 +1965,29 @@ Sam Jacobson
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="7" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1791813616681" data-listing-date-modified-sort="1781827200000" data-listing-reading-time-sort="3" data-listing-word-count-sort="532">
-<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_police_budget_review.html" class="no-external">
+<div class="quarto-post image-right" data-index="1" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1796554933495" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="2" data-listing-word-count-sort="305">
+<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_msd_budget_review.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./Other Posts/FY2027_budget_review/20260610_police_budget_review.html" class="no-external">FY2027 Police Budget</a>
+<a href="./Other Posts/FY2027_budget_review/20260610_msd_budget_review.html" class="no-external-icon">FY2027 Municipal Services Budget</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
 
 </div>
-<div class="delink listing-description"><a href="./Other Posts/FY2027_budget_review/20260610_police_budget_review.html" class="no-external">
-<p>Discussion of the FY2027 proposed Police Budget</p>
-</a></div>
+<div class="listing-description">
+<a href="./Other Posts/FY2027_budget_review/20260610_msd_budget_review.html" class="no-external-icon">
+<p>Discussion of the FY2027 proposed Municipal Services Department Budget</p>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./Other Posts/FY2027_budget_review/20260610_police_budget_review.html" class="no-external">
+<a href="./Other Posts/FY2027_budget_review/20260610_msd_budget_review.html" class="no-external-icon">
 <div class="listing-date">
 Jun 10, 2026
 </div>
@@ -2199,27 +1997,29 @@ Sam Jacobson
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="8" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1791813616681" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="1" data-listing-word-count-sort="151">
-<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_cm_budget_review.html" class="no-external">
+<div class="quarto-post image-right" data-index="2" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1796554933495" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="1" data-listing-word-count-sort="151">
+<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_cm_budget_review.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./Other Posts/FY2027_budget_review/20260610_cm_budget_review.html" class="no-external">FY2027 School Budget</a>
+<a href="./Other Posts/FY2027_budget_review/20260610_cm_budget_review.html" class="no-external-icon">FY2027 School Budget</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
 
 </div>
-<div class="delink listing-description"><a href="./Other Posts/FY2027_budget_review/20260610_cm_budget_review.html" class="no-external">
+<div class="listing-description">
+<a href="./Other Posts/FY2027_budget_review/20260610_cm_budget_review.html" class="no-external-icon">
 <p>Discussion of the FY2027 proposed City Manager’s office Budget</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./Other Posts/FY2027_budget_review/20260610_cm_budget_review.html" class="no-external">
+<a href="./Other Posts/FY2027_budget_review/20260610_cm_budget_review.html" class="no-external-icon">
 <div class="listing-date">
 Jun 10, 2026
 </div>
@@ -2229,27 +2029,221 @@ Sam Jacobson
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="9" data-categories="UmVmbGVjdGlvbg==" data-listing-date-sort="1769299200000" data-listing-file-modified-sort="1791813616680" data-listing-date-modified-sort="1769299200000" data-listing-reading-time-sort="4" data-listing-word-count-sort="678">
-<div class="thumbnail"><a href="./Other Posts/20250125_budget_workshop_reflection.html" class="no-external">
+<div class="quarto-post image-right" data-index="3" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1796554933495" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="4" data-listing-word-count-sort="635">
+<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_revenue_budget_review.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./Other Posts/20250125_budget_workshop_reflection.html" class="no-external">2026 Budget Visioning Reflection</a>
+<a href="./Other Posts/FY2027_budget_review/20260610_revenue_budget_review.html" class="no-external-icon">FY2027 City Revenue</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
+
+</div>
+<div class="listing-description">
+<a href="./Other Posts/FY2027_budget_review/20260610_revenue_budget_review.html" class="no-external-icon">
+<p>Discussion of the FY2027 proposed City Revenues</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./Other Posts/FY2027_budget_review/20260610_revenue_budget_review.html" class="no-external-icon">
+<div class="listing-date">
+Jun 10, 2026
+</div>
+<div class="listing-author">
+Sam Jacobson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="4" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1796554933495" data-listing-date-modified-sort="1781827200000" data-listing-reading-time-sort="2" data-listing-word-count-sort="346">
+<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_fire_budget_review.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./Other Posts/FY2027_budget_review/20260610_fire_budget_review.html" class="no-external-icon">FY2027 Fire Budget</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
+
+</div>
+<div class="listing-description">
+<a href="./Other Posts/FY2027_budget_review/20260610_fire_budget_review.html" class="no-external-icon">
+<p>Discussion of the FY2027 proposed Fire Budget</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./Other Posts/FY2027_budget_review/20260610_fire_budget_review.html" class="no-external-icon">
+<div class="listing-date">
+Jun 10, 2026
+</div>
+<div class="listing-author">
+Sam Jacobson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="5" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1796554933495" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="2" data-listing-word-count-sort="221">
+<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_parks_budget_review.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./Other Posts/FY2027_budget_review/20260610_parks_budget_review.html" class="no-external-icon">FY2027 Parks and Recreation Budget</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
+
+</div>
+<div class="listing-description">
+<a href="./Other Posts/FY2027_budget_review/20260610_parks_budget_review.html" class="no-external-icon">
+<p>Discussion of the FY2027 proposed Parks and Recreation Budget</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./Other Posts/FY2027_budget_review/20260610_parks_budget_review.html" class="no-external-icon">
+<div class="listing-date">
+Jun 10, 2026
+</div>
+<div class="listing-author">
+Sam Jacobson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="6" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1796554933495" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="1" data-listing-word-count-sort="109">
+<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external-icon">FY2027 Budget Landing page</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
+
+</div>
+<div class="listing-description">
+<a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external-icon">
+<p>Overall FY 2027 budget thoughts and links to specific budget sections</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./Other Posts/FY2027_budget_review/FY2027_Budget_TOC.html" class="no-external-icon">
+<div class="listing-date">
+Jun 10, 2026
+</div>
+<div class="listing-author">
+Sam Jacobson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="7" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1796554933495" data-listing-date-modified-sort="1781827200000" data-listing-reading-time-sort="3" data-listing-word-count-sort="532">
+<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_police_budget_review.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./Other Posts/FY2027_budget_review/20260610_police_budget_review.html" class="no-external-icon">FY2027 Police Budget</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
+
+</div>
+<div class="listing-description">
+<a href="./Other Posts/FY2027_budget_review/20260610_police_budget_review.html" class="no-external-icon">
+<p>Discussion of the FY2027 proposed Police Budget</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./Other Posts/FY2027_budget_review/20260610_police_budget_review.html" class="no-external-icon">
+<div class="listing-date">
+Jun 10, 2026
+</div>
+<div class="listing-author">
+Sam Jacobson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="8" data-categories="QnVkZ2V0" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1796554933495" data-listing-date-modified-sort="1783987200000" data-listing-reading-time-sort="4" data-listing-word-count-sort="701">
+<div class="thumbnail"><a href="./Other Posts/FY2027_budget_review/20260610_other_budget_review.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./Other Posts/FY2027_budget_review/20260610_other_budget_review.html" class="no-external-icon">FY2027 Other Budget</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QnVkZ2V0'); return false;">Budget</div>
+
+</div>
+<div class="listing-description">
+<a href="./Other Posts/FY2027_budget_review/20260610_other_budget_review.html" class="no-external-icon">
+<p>Discussion of the FY2027 proposed Finance, Welfare, Clerks, Library, and other departments’ Budgets</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./Other Posts/FY2027_budget_review/20260610_other_budget_review.html" class="no-external-icon">
+<div class="listing-date">
+Jun 10, 2026
+</div>
+<div class="listing-author">
+Sam Jacobson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="9" data-categories="UmVmbGVjdGlvbg==" data-listing-date-sort="1769299200000" data-listing-file-modified-sort="1796554933494" data-listing-date-modified-sort="1769299200000" data-listing-reading-time-sort="4" data-listing-word-count-sort="678">
+<div class="thumbnail"><a href="./Other Posts/20250125_budget_workshop_reflection.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./Other Posts/20250125_budget_workshop_reflection.html" class="no-external-icon">2026 Budget Visioning Reflection</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UmVmbGVjdGlvbg=='); return false;">Reflection</div>
 
 </div>
-<div class="delink listing-description"><a href="./Other Posts/20250125_budget_workshop_reflection.html" class="no-external">
+<div class="listing-description">
+<a href="./Other Posts/20250125_budget_workshop_reflection.html" class="no-external-icon">
 <p>2026 Budget Visioning Reflection</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./Other Posts/20250125_budget_workshop_reflection.html" class="no-external">
+<a href="./Other Posts/20250125_budget_workshop_reflection.html" class="no-external-icon">
 <div class="listing-date">
 Jan 25, 2026
 </div>
@@ -2346,7 +2340,8 @@ Sam Jacobson
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -2355,8 +2350,69 @@ Sam Jacobson
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -2370,6 +2426,7 @@ Sam Jacobson
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2532,44 +2589,54 @@ Sam Jacobson
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2667,6 +2734,9 @@ Sam Jacobson
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 
