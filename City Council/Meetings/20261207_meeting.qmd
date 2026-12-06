@@ -1,0 +1,235 @@
+---
+title: "December 07, 2026 City Council"
+description: "Preview of topics for 12/7/2026 City Council meeting"
+categories: City Council Meeting
+date: 12/06/2026
+date-modified: 12/06/2026
+author: Sam Jacobson
+---
+
+# Location: Franklin Elks
+
+# Time: 6:00 PM
+
+Agenda - No separate agenda provided. See page 1 of packet for agenda. 
+
+[Packet](https://franklinnh.portal.civicclerk.com/event/216/files/agenda/455)
+
+------------------------------------------------------------------------
+This is a standard City Council meeting, starting with public hearings, public comment, and then moving onto council business.
+
+Below are my preliminary thoughts and initial positions going into the meeting. Please email me at <sjacobson@franklinnh.gov> if you would like to discuss further. 
+
+There will be public hearings on agenda item 4 prior to Council discussion. You can also submit public comment before the meeting or if you cannot be present on the [city website](https://franklin-service-requests-39a5.vercel.app/?page=public-input).
+
+
+## Agenda Items
+
+## 1. Approval of Minutes 
+-   Summary:
+    - Minutes from October 26th City Council meeting
+    - Minutes from November 6th, 12th, and 17th special City Council meetings
+
+
+### How Sam Sees It: 
+- I was not present for the meetings on October 26, November 6, and November 12, so I will abstain from this discussion. 
+
+
+## 2. Property Lot Merge and Split
+- Summary: 
+    - The owner of tax map 134, lot 271 (33 Monroe Street) wants to undo some property merges to split a lot into two. 
+    - The proposed new configuration splits the lot into two equal parcels.
+    - The city assessor reviewed this request and noted that an existing dwelling straddles one of the proposed sub lots already, thus cannot be unmerged. this would not conflict with the proposed re-merge proposed by the current owner.
+    - The home was foreclosed and auctioned, following proper noticing requirements.
+
+
+### How Sam Sees It: 
+- This feels like a procedural requirement, and the current owner effectively wants to subdivide the lot.
+- I think they should be able to do this, and that we should approve this motion. 
+- I assume that the proposed reconfiguration will enable more housing to be built, which I view as a good goal. 
+
+## 3.  Payment of Back Taxes: Repurchase of Property
+- Summary: 
+    - The property owner lost their property because they did not pay their taxes. 
+    - Following NH law, they indicated they will pay back (<$3,000) taxes
+    - Assuming the payment is received, the city will return the deed of the property.
+
+### How Sam Sees It:
+- We should accept the payment of back taxes and return the property to the owner. 
+
+## 4. Bessie-Rowell Roof Repair
+- Summary:
+    - Bessie Rowell's (BRCC) roof is leaking, and a quote has been provided for $30,995.00 for repair.
+    - Three bids were solicited; the proposed bid is the low-bid option. 
+    - Public hearing on this issue is scheduled for 12/7.
+    - Money to come from the Bessie Rowell Building repairs fund.
+    - Currently $215,509.33 in Bessie Rowell Building repairs fund for use on BRCC.
+
+
+### How Sam Sees It:
+- We should repair this leak before it gets worse.
+
+#### Questions
+- All three quotes were solicited around September 1, why has this waited until December? 
+
+## 5. Set Public Hearing for Open Enrollment Plan
+- Summary:
+    - School board approved the open enrollment plan. 
+    - This extends open enrollment to Paul Smith School in addition  to the Middle and high schools. 
+    - Plan summary
+        - 5 students may enroll per grade level
+        - Open enrollment holds year to year(once accepted children do not need to reapply in subsequent years)
+        - Transportation is not guaranteed by either sending or receiving district
+        - Franklin school will collect 80% of the cost from the sending district and all special education costs
+        - No children living in franklin can use open enrollment to enroll in other districts 
+
+### How Sam Sees It:
+- I think we should schedule this public hearing.
+- After reviewing RSA 194-D, it seems to me that this should be handled by the school board. I am not opposed to use of the council for wider knowledge of the public hearing, but I think this process is the responsibility of the school board. 
+
+## 6. Soldier's Memorial Hall Construction Management
+- Summary: 
+    - Requests for proposals for construction management of soldier's memorial hall/city hall renovation have been sent out.
+    - Three responses received by September 25, 2026.
+    - City Manager recommends Bonnette, Page & Stone
+    - City Manager commits to presenting a legally reviewed contract to the City Council by Jan 4. 
+    - Next step is development of final design working with the architect (ARCOVE) then permits, then construction. 
+        - City Council to review and approve final design at a later date. 
+    - Current budget has 10% for CM fees
+    - Proposal reviews
+        - Bonnette Page and Sons
+            - Based out of Laconia
+            - Participated in other projects in franklin (e.g. Fire station, Franklin light and power apartments)
+            - Helped with Arcove 'value engineering' (redesign to save money), familiar with project.
+            - Born and raised in Franklin.
+            - Experience with Colonial theater in Laconia
+            - Commit to kickoff and check-in meetings
+            - Weekly meetings with subcontractors during construction to stay on schedule
+            - All employees have occupational health and safety (OSHA) certifications and conduct mock safety inspections
+            - Offer gap-filling in labor
+            - ~$45M annual business
+            - Certificates of insurance present and acceptable
+            - Costs
+                - Construction management: 2.5% construction cost (estimated $143,071)
+                - General Conditions: 5.7% construction cost ($336,224)/5863695
+                - Total: 10.2% Construction cost
+        - Milestone Construction
+            - Based out of concord
+            - Involved in projects like:  Tilton Police station, Manchester City hall, Concord Gasholder
+            - ~$50M annual work  
+            - Offer continuous estimation services to control costs.
+            - Proactively identify long lead materials to prevent delay.
+            - Use industry standard software (trimble, Autodesk) to standardize reporting and design.
+            - Offer gap-filling services in labor.
+                - Do not specify their rates are comparable. 
+            - Mandate OSHA and reference regular safety audits on job site.
+            - Costs
+                - Construction management: 3.25% construction cost (estimated $190,570)
+                - General Conditions: 7.6% construction cost ($445,640)
+                - Total 10.85% construction cost
+        - Turnstone
+            - Based in Milford
+            - Woman owned
+            - ~$30M annual business
+            - Experience with Amherst town hall restoration; sole bidder on project. Positive recommendation.  
+            - Mandate OSHA and reference regular safety audits on job site.
+                - Worker insurance modification (3% line increase) used to cover a minor car accident. 4 incidents over last 7 years. 
+            - Fees in the proposal and convert letter do not match (different assumed project costs; $5.8M vs. $6.8M).
+            - Use industry standard software (MS Project, Autodesk, Timberline) to standardize reporting and design. 
+                - Highlight cloud usage for flexibility and access. 
+            - Experience on specialty historical projects.
+            - Capacity for minor gap-filling labor.
+            - Project team has been with Turnstone less than 2 years including site super, accountant. Excepting the President/Vice president who have been part of company for 20+ years.
+            - Certificates of insurance present and acceptable.
+            - Costs
+                - Preconstruction fee : 0.08% construction cost (estimated $5,000)
+                - Construction management: 3% construction cost (estimated $175,910)
+                - Bond fee: 0.66% construction cost ($39,075)
+                - General Conditions: 6.4% construction cost ($445,640)
+                - Total: 10.14% construction cost
+ 
+### How Sam Sees it: 
+- My preference is for Bonnette, Page and Sons (BPS) for the following reasons: 
+    - Middle cost estimate
+    - Size of firm ($50M)
+    - Local experience (e.g. firehouse) and connection to community
+    - Commitment to regular check in meetings with City Manager and owners
+    - Interfaced with Arcove/familiar with project and value engineering already
+        - Sometimes a second set of eyes is helpful; in this case it may be more cost with less benefit. 
+- Either of the other options area acceptable to me, I'd prefer Turnstone over Milestone given their proposal packages. Turnstone is smaller and the low bid which makes me concerned about change orders. Smaller companies can provide more direct service (evidenced by the Amherst recommendation). Turnstone's project team is new to Turnstone, which is concerning.  
+- I am concerned that these submittals were received by September 25 and likely are good for 90 days. The January 4 2027 city council meeting is 101 days from September 25, which may be an issue for contracting. 
+
+
+## 7. Franklin Historical Society Bulletin
+- Summary: 
+    - Allow Franklin historical society (FHS) to install bulletin board in west Franklin.
+    - Extends history walk from Central street to west Franklin.
+    - There is no cost to the City for this and FHS will maintain it.
+
+### How Sam Sees It: 
+- We should allow the installation of this sign 
+
+## 8. Amend Loan terms for Ambulance
+
+- Summary:
+    - Loan costs have gone up since approval of the ambulance via debt servicing. 
+    - City slated to receive ambulance in January 2027. 
+    - Extending loan terms from 7 to 10 years keeps the cost within budgeted amount (~$60,000)
+    - Retaining the 7 year loan term increases the annual cost to $80,202.
+    - $31,000 spent on repairs of current ambulance
+    - Total cost of the ambulance is $466,236
+### How Sam Sees It: 
+- I appreciate wanting to extend the life of the loan to stay in budget, but I think that will cost too much.
+- I'd like to address this at the next budget cycle, potentially paying some of this cost early.
+- This was last discussed on 8/3/26 with passage of resolution 02-27, accepting the change to delivery times but not defining the payment.  
+
+#### Questions
+- What are the cost total cost implications for making this change (going from 7 to 10 year repayment)? 
+
+## 9. New Representatives for Winnipesaukee River Basin Program Advisory Board
+
+- Summary:
+    - Franklin gets one seat on this board
+    - Megan Boobar (Municipal services department [MSD]) is recommended as the appointee
+    - Rocky Marsh is proposed alternate
+
+### How Sam Sees It: 
+- Megan is a good candidate and we should appoint her.
+
+
+## 10. Short Term Rental Public Hearing 
+Here is a link to the draft [short term rental ordinance](../files/20261125_draft_STR_regulation.pdf)
+
+Summary: 
+    - Set a public hearing on [short term rental ordinance](../files/20261125_draft_STR_regulation.pdf) for January 4, 2027 - old business
+    - STR ordinances have been working through Legislative committee all year
+    - Proposed ordinance does the following:
+        - Brings applicants in front of the zoning board
+        - Requires: 
+            - Plot plan 
+            - Septic system inspection
+            - 24-hour local contact reachable and available to be on-site within 2 hours
+            - NH Rooms and Meals Tax ID
+            - Proof of required liability insurance
+            - Proof of Zoning Board of Adjustment approval (Special Exception or Variance)
+        - Application Fee is $250
+        - Caps rental days to 179 cumulative days (if owner lives in property) or 120 cumulative days (if owner does not live in property)
+        - Short term rentals are rentals lasting less than 30 days
+        - Fire department would conduct a life-safety inspection, valid for 5 years
+        - Enforcement is complaint driven
+        - Operating without a certificate has financial penalties
+        - Enforcement to begin 1 year following adoption. This allows the fire department to staff/train up and gives current STR operators time to plan and get their certificates. 
+
+### How Sam Sees it: 
+- We should set this public hearing to gather public comment 
+- I can see loosening or removing the caps on rental days given enforcement difficulty and lack of alternatives (e.g. hotels, motels) in Franklin.
+
+## 11. Short Term Rental Public Hearing 
+- Summary:
+    - Set public hearing for code changes related to public hearings (chapter 31) on January 4th 2027 - old business. 
+    -  Allows more than just city clerk to publish hearings
+    - Changes lead time for public hearing notice from 10 days to 7 days globally, except when defined otherwise in RSA.
+    - Retains the need to post in the newspaper.
+### How Sam Sees it: 
+- We should schedule this hearing.
+- This came before the council already and is a revision based on the council's input. 
