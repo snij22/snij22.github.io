@@ -3,7 +3,6 @@ title: "Tax Battle: Webster Lake vs. Central Street"
 description: Where should the City of Franklin focus its development efforts?
 categories: [Zoning, taxes]
 format: html
-fig-align: center
 date: 12/18/2026
 date-modified: 12/18/2026
 execute:
