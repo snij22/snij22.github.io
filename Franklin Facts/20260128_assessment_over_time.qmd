@@ -1,0 +1,371 @@
+---
+title: "Tax Battle: Webster Lake vs. Central Street"
+description: Where should the City of Franklin focus its development efforts?
+categories: [Zoning, taxes]
+format: html
+fig-align: center
+date: 12/18/2026
+date-modified: 12/18/2026
+execute:
+  echo: false
+  warning: false
+---
+
+## Introduction
+
+The city of Franklin has a finite budget and limited attention to dedicate toward growing tax revenue. In conversation with Franklin residents, I hear "all of the value of Franklin is in Webster Lake", and "revitalizing downtown is the key to lowering property taxes". I want to know how much tax these two areas of the city generate, which is more efficient, and how the relative values have changed over time. The answers to these questions should guide city-based development efforts - investing our limited development budget in areas with the greatest likelihood of return. 
+
+
+The data for this post come from [NH tax kiosk](https://nhtaxkiosk.com/?KIOSKID=FRANKLIN), the online portal used to pay taxes. I gathered this data in late 2025, so it may have changed since then, but I believe it is complete enough for this analysis. This post will not name individual property owners; instead, it will examine, in aggregate, the changes in assessed value. 
+
+
+# Which Area Generates the Most Tax Revenue?
+
+## Lakes and Cities
+
+Below is a map that I am going to be using to look at two portions of the city: the Lake Protection District and the Downtown Revitalization District. The city of Franklin includes a series of overlays (areas on zoning maps that group related properties together) in its planning documents. I've used two zoning overlays to select the relevant parcels: the "Lake Protection District" and the "Downtown Revitalization Overlay District". 
+
+```{r read in data}
+
+library(tidyverse)
+library(sf)
+library(gt)
+library(tmap)
+tmap_mode("view")
+better_zone_map<- read_sf(here::here(".data/outputs/parcel_nums_with_zone.shp")) 
+
+prop_data<- read_csv(here::here(".data/20251116_geo_dat/prop_card_data_combined.csv")) %>%
+    select(PARCEL_, LANDUSE) %>%
+    distinct() 
+
+
+zone_sf<- read_sf(here::here(".data/20251116_geo_dat/zone_polys.shp")) 
+
+a<- zone_sf %>% st_zm() %>% st_transform(st_crs(better_zone_map)) %>% 
+    group_by(NAME) %>% 
+    filter(LABEL == "DROD"| LABEL =="LP")
+peabody<- better_zone_map %>% filter(PARCEL_ == "117-138-00")
+lakes_and_hist<- st_intersection(better_zone_map, a) %>%
+    #bind_rows(peabody) %>% 
+     filter(!PARCEL_ %in% c(
+        "000-WATER-00", "000-000-00", 
+        "117-405-00", #Odell 
+        "117-346-00", "117-321-00", "117-347-00", "117-320-00" #Downtown slivers 
+        )) %>%    
+    mutate(lead_3 = str_sub(PARCEL_, start = 1, end =3)) %>%
+    mutate(group = if_else(lead_3<100, "Lake", "Downtown"))%>%
+    group_by(PARCEL_) %>%
+    slice(1) %>%
+    left_join(prop_data) %>% 
+    replace_na(list(LANDUSE = "Missing")) # two missing properties of interest. One over the old penstock downtown and one right of way off webster av
+
+lakes_and_hist<- lakes_and_hist %>% ungroup() %>% 
+    mutate(
+        land_use_2  = fct_collapse(LANDUSE, 
+        "Unmanaged" = c("UNMNGD PINE", "UNMNGD OTHER"),
+        "State/Municipal" = c("EXEMPT-STATE","EXEMPT-MUNIC"), 
+        "Multi-Family" = c("2F RES", "3F RES"), 
+        "1F RES" = c("1F RES", "1F RES WTR ACS", "1F RES WTRFRNT"))
+    )
+
+
+ts_raw<- read_csv(here::here(".data/assess_ts_comb.csv"))
+
+ts_dat<- ts_raw %>% filter(Type == "Property Tax" ) %>% 
+    select(PARCEL_, `Bill Amount`, `Due Date`) %>%
+    janitor::clean_names()%>%
+    mutate(due_date= mdy(due_date)) %>%
+    filter(due_date >= "2015-01-01") 
+
+#median annual tax is 5033
+
+
+
+``` 
+
+
+```{r leaflet of lake}
+lakes_and_hist %>%
+    tm_shape() +
+    tm_polygons(fill = "group")
+```
+
+## Property Use
+Franklin's downtown and Webster Lake offer different ideas to residents. Downtown conjures images of shops and restaurants, while Webster Lake conjures images of peaceful fishing, boating, and sunsets. The purpose of these areas is different, so I assume the properties that make them up will have different uses. 
+
+The below chart looks at the land use parameter on the tax card. This identifies each parcel in categories like 1 family residential (1F residential), 2 family residential (2F residential), and commercial/industrial (COM/IND). Note that this is not zoning; this is the use of the property. It's also not perfect - some parcels may be missing classifications or be misclassified.
+
+My intuition is that Webster Lake will be dominated by single family residential, while the downtown will be multifamily and commercial.
+
+
+```{r map the land use}
+#| fig-align: center
+
+
+parc_count<- lakes_and_hist %>%st_drop_geometry() %>% 
+    mutate(landuse2 = case_when(str_detect(LANDUSE, "RES") ~ "Residential",
+    str_detect(LANDUSE, "COM") ~ "Commercial/Industrial",
+    .default = "Other"
+    )) %>% 
+            group_by(group, landuse2,LANDUSE) %>% count(name = "Number of Parcels") %>% ungroup()
+
+
+parc_count %>% group_by(group, landuse2) %>% summarise(`Number of Parcels` = sum(`Number of Parcels`)) %>%
+    ggplot(aes(x = landuse2, y = `Number of Parcels`, fill = group))  + 
+    geom_col(position = position_dodge2()) + 
+    scale_fill_discrete(name = NULL) + 
+    theme_bw()
+
+
+
+tab1<- parc_count %>% gt(rowname_col = "LANDUSE", 
+            groupname_col = "landuse2") %>%
+            summary_rows(
+                group = list("group","landuse2"), 
+            columns = "Number of 
+            Parcels", 
+            fns = list( label = "Total", fn = "sum"), side = "top", )
+
+tab2<- parc_count %>% gt(rowname_col = "group", 
+            groupname_col = "landuse2") %>%
+            summary_rows(
+                group = list("group","landuse2"), 
+            columns = "Number of 
+            Parcels", 
+            fns = list( label = "Total", fn = "sum"), side = "top", )  %>% 
+                tab_header(title = "Breakdown of parcels by group and landuse type")
+
+
+
+```
+
+Sure enough, this is what we see. The chart above shows the residential land use types grouped together and shows the following: 
+
+1. Most of the Webster Lake parcels are residential, while the downtown is mostly commercial.
+2. The lake has more parcels (472) and greater area (18,602 acres) than downtown (51 parcels, 454 acres). 
+
+Taking the same information and mapping it shows the spatial relationships between the different parcels. The below map colors each parcel in the two areas by its use. Around Webster Lake, single family residential parcels dominate and largely are built next to each other. This suggests most of the parcels are families living together around the lake, with a handful of rural uses (farms, utilities) thrown in. In the downtown area, commercial and municipal parcels are adjacent, especially off central street. Multi-family parcels are few and not in the center of the district. 
+
+
+```{r filled map}
+
+
+lakes_and_hist %>%
+    tm_shape() +
+    tm_polygons(fill = "land_use_2", fill.scale = tm_scale_categorical(values.repeat = F))
+```
+
+The table below shows the breakdown of the grouped parcel data, revealing that most of the "Other" downtown is exempt municipal/state, while around the lake it is farm or timber. The table also highlights the limit of some of these classification in mixed-use areas. For example, in the downtown area, some parcels that are classified as commercial/industrial are used for business (at street level) and housing above. These are counted as commercial, even though they also serve as residential and commercial. 
+
+```{r table insert}
+tab2
+```
+
+
+## Tax Contribution by Area
+
+Next, we can calculate the amount of tax revenue from each area to understand which area provides more tax to the city of Franklin. 
+
+```{r 2025 tax data}
+#| fig-align: center
+
+comb<- lakes_and_hist%>%
+    mutate(area = st_area(geometry)) %>% 
+    st_drop_geometry() %>%
+    select(PARCEL_, NAME, LABEL, area, group, LANDUSE)%>% distinct() %>% 
+    left_join(ts_dat, join_by(PARCEL_==parcel)) 
+
+tot_areas<- comb %>% group_by(group) %>% summarise(tot_area = sum(area), 
+                                                    tot_area = units::set_units(tot_area, acre))
+
+annual<-comb %>%
+    mutate(year= year(due_date)) %>%
+    drop_na(year) %>% #removes 3 properties. one with taxes at some point in the last 2 years (075-048-01)
+    group_by(group, PARCEL_, year) %>%
+    summarize(annual_tax= sum(bill_amount)) %>% 
+    filter(!(PARCEL_ == "075-036-00" & annual_tax>50000)) #remove one obscenely high water bill (75k) from that parcel
+
+
+annual_tax_cont<- annual %>% filter(year == "2025") %>% group_by(group) %>% summarise( total_tax = sum(annual_tax, na.rm = T)) %>%
+    ggplot(aes(x = group, y = total_tax)) + 
+    geom_col() + 
+    scale_y_continuous(labels = scales::label_currency()) + 
+    theme_bw() + 
+    labs(x = NULL, y = "Total 2025 Tax Contribution", 
+    title = "2025 Tax Contribution by group")
+
+annual_tax_cont
+
+
+
+
+
+```
+
+
+Webster Lake properties provided about $2,692,758 to the city in 2025, about 10 times more than the downtown ($336,271). The lake has the benefit of 9 times the number of parcels and 40 times more area (18,602 acres of lake vs 454 acres in the downtown). Viewed this way, in 2025, the lake provided more tax revenue to the City, 
+
+# Which Area Generates Tax Revenue More Efficiently?
+
+While in 2025 Webster Lake provided more tax revenue to the City, it was not as efficient as the downtown. As previously stated, the lake has the benefit of 9 times the number of parcels and 40 times more area (18,602 acres of lake vs 454 acres in the downtown). The amount of tax revenue generated per acre in the lake is $144.76 and downtown is $740.69, making downtown more efficient than the lake.
+
+Franklin's downtown is more efficient than the lake, despite the numerous empty storefronts. Filling storefronts would further raise the value of the land, effectively increasing the tax that can be generated from the downtown area. However, under a tax capped system, raising taxes in one area lowers taxes in another area (simply - more on this in a future post). 
+
+## Tax Distribution 
+
+As shown above, the tax generated per acre is greater for the downtown than for the lake, but that tax is not equally shared. Is there one property that is driving all of the tax generation in each group? 
+
+
+```{r histogram}
+#| fig-align: center
+
+tax_hist<- annual %>% filter(year == "2025") %>% 
+    ggplot(aes(x =annual_tax, group= PARCEL_)) + 
+    geom_histogram(binwidth = 2000) + 
+    facet_grid(rows=vars(group))  + 
+    scale_x_continuous(labels = scales::label_currency()) + 
+    theme_bw() + 
+    labs(title = "Histogram of Annual Taxes in 2025", 
+    x = "Annual Tax ($)", 
+    y = "Number of parcels")   
+
+tax_hist
+```
+
+
+The above histogram counts the number of parcels in $2,000 tax buckets. It shows the wider range of tax values of property in the downtown area and the smaller number of overall properties. It also shows there are a couple of highly taxed properties (>$20,000) in both areas. The bars near zero represent tax exempt land (e.g. municipally owned land). This suggests that this handful of highly-taxed properties are not solely driving the tax contribution in either group. 
+
+# How Have Relative Values Changed Over Time?
+
+## Tax Revenue over Time
+
+Up until now, this post has looked at 2025 tax data. NH tax kiosk records go back to 2015. Below is the tax revenue charted over the last 10 years. Note that each series is on its own scale. 
+
+
+```{r ts taxes} 
+#| fig-align: center
+
+summ_by_group<- annual %>%
+    group_by(group, year) %>%
+    summarize(mean_tax = mean(annual_tax, na.rm=T), 
+    tot_tax= sum(annual_tax, na.rm=T), 
+    med_tax= median(annual_tax, na.rm=T))
+    
+
+annual %>%
+    group_by(group, year) %>%
+    summarize(mean_tax = mean(annual_tax, na.rm=T), 
+    tot_tax= sum(annual_tax, na.rm=T))%>%
+        ggplot(aes(x=year, y = tot_tax, color= group)) +
+        geom_line() + 
+        scale_y_continuous(labels = scales::label_currency())  +
+        scale_color_discrete(name = NULL) + 
+        scale_x_continuous(n.breaks = 10) + 
+                labs(title = "Total Tax", 
+        x = NULL, 
+        y = NULL) + 
+            theme_bw() + 
+            facet_grid(rows = vars(group), scales = "free_y")
+
+```
+
+The plot shows that the lake has always contributed more tax than downtown over the last 10 years. It also shows that the the amount of tax from both areas changes over time, generally increasing. Large changes in the total amount of tax revenue generated happened in 2017-2018 and 2022-2023. In 2017-2018, both groups jumped in the amount of tax raised. In 2022-2023 lake tax revenue rose, while downtown tax revenue fell. These time frames are related to periodic reassessments of property values in the city. 
+
+## Assessments
+
+Taxes are generally calculated by taking the assessed value of a property, dividing it by 1,000, and multiplying it by the tax rate. The tax rate changes each year and is a combination of municipal, county and state taxes. [Franklin publishes](https://www.franklinnh.gov/DocumentCenter/View/3877/2026-Tax-Data?bidId=) a nice breakdown on the city website. 
+
+Franklin is a tax capped city, so its tax rate is balanced by the municipal budget. The budget has a spending limitation built in. The budget can only increase by an inflation factor (typically ~2-3%) each year. The spending limitation can be exceeded for capital improvement spending, losses in revenue and a handful of other reasons. Since the total amount of tax revenue the city collects is not really changing, but the assessments are, tax contributions see-saw; if assessed values go up, tax rates go down. If assessed values go down, tax rates go up.
+
+Individual tax bills do change significantly during reassessments. Periodic reassessments rebalance the tax distribution across the entire city. Reassessments can be triggered from changes to the property, like getting a permit for a renovation.
+
+Calculating the assessed value from the property tax collected ((tax*1000)/ tax rate) shows the impact of reassessments. Below is a chart of the median assessed value of a downtown or lake property over the last 10 years. 
+```{r assessments}
+#| fig-align: center
+
+
+tax_rate_table<- tribble(~year,	~tax_rate,
+2010,   20.59,
+2011,   21.14,
+2012,   21.52,
+2013,   22.22,
+2014,	24.95,
+2015,	25.03,
+2016,	25.23,
+2017,	25.56,
+2018,	21.96,
+2019,	22.47,
+2020,	22.84,
+2021,	23.21,
+2022,	24.39,
+2023,	16.26,
+2024,	17.15,
+2025,	17.63,
+2026,   18.03) 
+
+
+annual_assessed<- annual %>%
+    left_join(tax_rate_table) %>%
+    mutate(assessed_value = (annual_tax *1000)/tax_rate) 
+    
+# annual_assessed %>% 
+#     ggplot(aes(y =assessed_value, x = year, group= PARCEL_)) + 
+#     geom_line(alpha=.3) + 
+#     scale_y_continuous(labels= scales::label_currency()) + 
+#     scale_x_continuous(n.breaks = 10) + 
+#     facet_grid(rows=vars(group)) +
+#     theme_bw() +
+#     labs(x = "Year",y = "Assessed Value ($)", 
+#     title= "Lake properties rise and fall together, Downtown is variable")    
+
+annual_assessed2<- annual_assessed %>% 
+    group_by(group, year) %>% filter(assessed_value >0) %>% 
+    summarize(med_ass = median(assessed_value, na.rm = T), 
+    mean_ass = mean(assessed_value, na.rm = T)) 
+
+
+annual_assessed2 %>% 
+    ggplot(aes(x = year, y = med_ass, color = group)) + 
+        geom_line() +
+        scale_x_continuous(n.breaks = 10)  +
+        theme_bw() + 
+        scale_color_discrete(name = NULL) + 
+        scale_y_continuous(labels = scales::label_currency()) + 
+        labs(x = NULL, 
+        y = "Median Assessed Value ($)", 
+        title = "Assessments bounce between Downtown and Lake")
+
+tot_ass<- annual_assessed %>% 
+    group_by(group, year) %>% filter(assessed_value >0) %>% 
+    summarize(med_ass = median(assessed_value, na.rm = T), 
+    mean_ass = mean(assessed_value, na.rm = T)) %>% 
+        ungroup() %>%
+        group_by(year) %>% 
+        summarize(tot = sum(med_ass)) %>%
+        ggplot(aes(x = year, y = tot)) + 
+        geom_line()
+
+
+#option 2 - context of the total assessed value 
+# ggplot() + 
+#         geom_col(data = annual_assessed2, aes(x = year, y = med_ass, fill = group ), position = position_dodge2()) + 
+#         geom_line(data = tot_ass, aes(x = year, y = tot), color = "black") + 
+#         scale_x_continuous(n.breaks = 10)  +
+#         theme_bw() + 
+#         scale_color_discrete(name = NULL) + 
+#         scale_y_continuous(labels = scales::label_currency()) + 
+#         labs(x = NULL, 
+#         y = "Median Assessed Value ($)", 
+#         title = "Assessments bounce between Downtown and Lake")
+
+
+
+```
+
+This plot shows that assessed values between both areas is different. The lake is sensitive to the reassessment years, but in between, the assessed values are relatively flat. This suggests residents are not improving their homes or otherwise triggering reassessments, which aligns with a more mature area of the city. Conversely, downtown is changing both during reassessments and in between, especially since 2023. This suggests that the downtown is making more substantive improvements to their properties (i.e. growing) than the lake. 
+
+This plot also shows periodic reassessment in action. Around 2018, there was a reassessment that lowered the lake's median assessed value below downtown. Then in 2023, the assessment swapped the two, and the lake was assessed higher than downtown. See-sawing the assessments back and forth is not growing the overall tax revenue of the city. It is changing which group is paying for it. 
+
+# Conclusion
+The lake and downtown are two easily-identified areas of the city that both contribute to the city's tax revenue. The lake provides more overall revenue, but the downtown is more efficient. Over the last few years, downtown properties have grown in value, independent of scheduled reassessments. The reassessment process shifts which area is generating more taxes for the city, but because we are in a tax capped city, a similar total amount of taxes are collected regardless. Effectively, the tax bill is passed from one to another. These data suggest that future development efforts should focus more on downtown, as it has capacity to grow and is more efficient at generating revenue. 
+

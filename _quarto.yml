@@ -13,13 +13,14 @@ website:
     right:
       - icon: rss
         href: index.qmd
+    background: secondary
   margin-footer: subscribe.html
 
 
 format:
   html:
-    theme: darkly
-    css: styles.css
+    theme: 
+      - darkly
     toc: true
 
 execute:
