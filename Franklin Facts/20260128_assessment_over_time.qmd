@@ -3,6 +3,7 @@ title: "Tax Battle: Webster Lake vs. Central Street"
 description: Where should the City of Franklin focus its development efforts?
 categories: [Zoning, taxes]
 format: html
+fig-align: center
 date: 12/18/2026
 date-modified: 12/18/2026
 execute:
@@ -98,7 +99,6 @@ My intuition is that Webster Lake will be dominated by single family residential
 
 
 ```{r map the land use}
-#| fig-align: center
 
 
 parc_count<- lakes_and_hist %>%st_drop_geometry() %>% 
@@ -166,7 +166,6 @@ tab2
 Next, we can calculate the amount of tax revenue from each area to understand which area provides more tax to the city of Franklin. 
 
 ```{r 2025 tax data}
-#| fig-align: center
 
 comb<- lakes_and_hist%>%
     mutate(area = st_area(geometry)) %>% 
@@ -216,7 +215,6 @@ As shown above, the tax generated per acre is greater for the downtown than for 
 
 
 ```{r histogram}
-#| fig-align: center
 
 tax_hist<- annual %>% filter(year == "2025") %>% 
     ggplot(aes(x =annual_tax, group= PARCEL_)) + 
@@ -242,7 +240,6 @@ Up until now, this post has looked at 2025 tax data. NH tax kiosk records go bac
 
 
 ```{r ts taxes} 
-#| fig-align: center
 
 summ_by_group<- annual %>%
     group_by(group, year) %>%
@@ -280,7 +277,6 @@ Individual tax bills do change significantly during reassessments. Periodic reas
 
 Calculating the assessed value from the property tax collected ((tax*1000)/ tax rate) shows the impact of reassessments. Below is a chart of the median assessed value of a downtown or lake property over the last 10 years. 
 ```{r assessments}
-#| fig-align: center
 
 
 tax_rate_table<- tribble(~year,	~tax_rate,
