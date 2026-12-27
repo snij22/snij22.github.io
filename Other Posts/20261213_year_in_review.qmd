@@ -2,8 +2,8 @@
 title: "2026 Year in Review "
 description: "Reflection on year 1"
 categories: Reflections
-date: 12/26/2026
-date-modified: 12/26/2026
+date: 12/27/2026
+date-modified: 12/27/2026
 author: Sam Jacobson
 ---
 
